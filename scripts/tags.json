@@ -1001,5 +1001,15 @@
       "ja": "#日記",
       "en": "#journaling"
     }
+  ],
+  "shachonikki_day127": [
+    {
+      "ja": "#目標",
+      "en": "#goals"
+    },
+    {
+      "ja": "#習慣",
+      "en": "#habits"
+    }
   ]
 }
