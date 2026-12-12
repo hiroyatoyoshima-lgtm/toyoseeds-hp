@@ -1067,5 +1067,15 @@
       "ja": "#経営",
       "en": "#business"
     }
+  ],
+  "shachonikki_day136": [
+    {
+      "ja": "#目標",
+      "en": "#goals"
+    },
+    {
+      "ja": "#日記",
+      "en": "#journaling"
+    }
   ]
 }
