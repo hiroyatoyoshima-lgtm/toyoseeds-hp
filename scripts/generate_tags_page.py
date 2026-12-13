@@ -34,10 +34,11 @@ PAGE = """<!doctype html>
 <meta property="og:title" data-en-content="Tags | ToyoSeeds LLC" content="タグ一覧｜ToyoSeeds合同会社">
 <meta property="og:description" data-en-content="Every tag on the ToyoSeeds diaries, and the posts under each one." content="ToyoSeedsの日記についているタグと、その記事の一覧です。">
 <meta property="og:url" content="{base}/tags/">
-<meta property="og:image" content="{base}/assets/og-image-v3.jpg">
+<meta property="og:image" content="{base}/assets/og-image-v4.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../assets/content-v2.css">
 <script src="../assets/i18n.js" defer></script>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
 <body>
 <header class="content-header">

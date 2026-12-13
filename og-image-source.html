@@ -3,33 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=1200, initial-scale=1">
+  <meta name="robots" content="noindex">
   <title>ToyoSeeds OGP Image</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&amp;family=Noto+Sans+JP:wght@500;700;800&amp;display=swap" rel="stylesheet">
   <style>
     * { box-sizing: border-box; }
     html, body { width: 1200px; height: 630px; margin: 0; overflow: hidden; }
-    body {
-      position: relative;
-      background:
-        linear-gradient(90deg, rgba(30,39,97,.78) 0%, rgba(30,39,97,.68) 40%, rgba(30,39,97,.48) 58%, rgba(30,39,97,.10) 82%, rgba(30,39,97,.02) 100%),
-        url("./assets/stay.webp") center / cover no-repeat;
-      color: #fff;
-      font-family: "Yu Gothic", "YuGothic", "Hiragino Sans", "Meiryo", sans-serif;
-      -webkit-font-smoothing: antialiased;
-    }
-    .content { position: absolute; inset: 0; width: 690px; padding: 72px 0 62px 76px; display: flex; flex-direction: column; }
-    .logo { font: 800 38px/1 Arial, sans-serif; letter-spacing: -.04em; }
-    .logo span { color: #59bd61; }
-    .line { width: 76px; height: 8px; margin-top: 26px; border-radius: 999px; background: #59bd61; }
-    h1 { margin: 60px 0 0; font-size: 58px; font-weight: 800; line-height: 1.42; letter-spacing: .02em; white-space: nowrap; }
-    p { margin: auto 0 0; font-size: 23px; font-weight: 600; line-height: 1.8; letter-spacing: .04em; color: rgba(255,255,255,.84); }
+    body { display: flex; background: #F6F1E7; color: #29382A; font-family: "Noto Sans JP", sans-serif; -webkit-font-smoothing: antialiased; }
+    .content { width: 700px; flex: 0 0 700px; padding: 70px 0 64px 76px; display: flex; flex-direction: column; }
+    .logo { height: 40px; width: auto; align-self: flex-start; }
+    .eyebrow { margin: auto 0 0; font-size: 24px; font-weight: 700; letter-spacing: .06em; color: #3D7F55; }
+    h1 { margin: 22px 0 0; font-size: 56px; font-weight: 800; line-height: 1.38; letter-spacing: .02em; white-space: nowrap; }
+    p { margin: 40px 0 0; font-size: 20px; font-weight: 500; line-height: 1.7; letter-spacing: .04em; color: #4A554F; }
+    .photo { flex: 1; background: url("./assets/stay.webp") center / cover no-repeat; }
   </style>
 </head>
 <body>
   <main class="content">
-    <div class="logo">Toyo<span>Seeds</span></div>
-    <div class="line"></div>
-    <h1>AI・データで、<br>ビジネスを加速する。</h1>
-    <p>宿を営み、店を営み、<br>その現場をテクノロジーで回す。</p>
+    <img class="logo" src="./assets/logo.svg" alt="ToyoSeeds">
+    <div class="eyebrow">泊まる場所も、働く現場も。</div>
+    <h1>ワクワクする場所を、<br>つくり続ける。</h1>
+    <p>福岡で宿「SEEDS STAY」を営みながら、<br>企業のAI・データ活用を支援しています。</p>
   </main>
+  <div class="photo"></div>
 </body>
 </html>

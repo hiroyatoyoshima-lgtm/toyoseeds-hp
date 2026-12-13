@@ -137,10 +137,11 @@ const article = `<!doctype html>
 <meta property="og:title"${dataEn(titleEn && titleEn + " | ToyoSeeds LLC", "data-en-content")} content="vol${vol} ${esc(title)}｜ToyoSeeds合同会社">
 <meta property="og:description"${dataEn(descEn, "data-en-content")} content="${esc(desc)}">
 <meta property="og:url" content="${BASE}/${slug}/">
-<meta property="og:image" content="${BASE}/assets/og-image-v3.jpg">
+<meta property="og:image" content="${BASE}/assets/og-image-v4.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../assets/content-v2.css">
 <script src="../assets/i18n.js" defer></script>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
 <body>
 <header class="content-header">
