@@ -1123,5 +1123,11 @@
       "ja": "#seedsstay",
       "en": "#seedsstay"
     }
+  ],
+  "shachonikki_day142": [
+    {
+      "ja": "#日記",
+      "en": "#journaling"
+    }
   ]
 }
