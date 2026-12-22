@@ -1141,5 +1141,15 @@
       "ja": "#ピアノ",
       "en": "#piano"
     }
+  ],
+  "shachonikki_day145": [
+    {
+      "ja": "#日記",
+      "en": "#journaling"
+    },
+    {
+      "ja": "#seedsstay",
+      "en": "#seedsstay"
+    }
   ]
 }
