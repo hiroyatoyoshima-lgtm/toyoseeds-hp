@@ -51,7 +51,7 @@
   function openMailClient(data) {
     const subject = t().subject(data.name);
     const body = t().mailBody(data).join('\n');
-    const mailto = `mailto:hiroyatoyoshima@toyoseeds.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const mailto = `mailto:hiroyatoyoshima@toyoseeds.com,satoshikojima@toyoseeds.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     window.location.href = mailto;
     status.className = 'form-status is-success';
     status.textContent = t().mailOpened;
