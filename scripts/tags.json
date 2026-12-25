@@ -1157,5 +1157,15 @@
       "ja": "#つながるbar",
       "en": "#tsunagarubar"
     }
+  ],
+  "shachonikki_day147": [
+    {
+      "ja": "#習慣",
+      "en": "#habits"
+    },
+    {
+      "ja": "#目標",
+      "en": "#goals"
+    }
   ]
 }
