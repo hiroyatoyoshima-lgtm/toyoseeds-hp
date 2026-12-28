@@ -1183,5 +1183,15 @@
       "ja": "#seedsstay",
       "en": "#seedsstay"
     }
+  ],
+  "shachonikki_day150": [
+    {
+      "ja": "#seedsstay",
+      "en": "#seedsstay"
+    },
+    {
+      "ja": "#ai",
+      "en": "#ai"
+    }
   ]
 }
