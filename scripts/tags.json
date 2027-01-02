@@ -1229,5 +1229,15 @@
       "ja": "#昔の話",
       "en": "#lookingback"
     }
+  ],
+  "shachonikki_day155": [
+    {
+      "ja": "#日記",
+      "en": "#journaling"
+    },
+    {
+      "ja": "#経営",
+      "en": "#business"
+    }
   ]
 }
